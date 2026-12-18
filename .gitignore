@@ -1,0 +1,46 @@
+# ===== Segredos (NUNCA versionar) =====
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+secrets/
+credentials*.json
+token*.json
+client_secret*.json
+service-account*.json
+
+# ===== Dados locais (ficam fora do repositório público) =====
+data/
+dados/
+*.db
+*.sqlite
+*.sqlite3
+*.csv
+*.xlsx
+*.log
+logs/
+
+# ===== Python =====
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# ===== Editores e sistema =====
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# ===== Configuração local do Claude Code =====
+.claude/settings.local.json
